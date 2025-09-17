@@ -1,0 +1,21 @@
+🤖 Bot: Farmankhan1999_bot  
+👤 User: فرمان  
+📝 Owner: فرمان خان  
+
+📜 Trading Signals History  
+7276229230:AAGK-By93KfrH9uNaGuBwo7zsjju4xH06_0
+1) 📈 Buy BTC/USDT @ 42,000  
+   🎯 Target: 44,000  
+   ✅ Result: Target Hit  
+
+2) 📉 Sell ETH/USDT @ 3,200  
+   🎯 Target: 3,000  
+   ❌ Result: Stoploss  
+
+3) 📈 Buy BNB/USDT @ 250  
+   🎯 Target: 280  
+   ⏳ Result: Running  
+
+4) 📉 Sell XRP/USDT @ 0.55  
+   🎯 Target: 0.50  
+   ✅ Result: Target Hit
